@@ -1,4 +1,4 @@
-url: ~
+url: https://tylermorganwall.github.io/tree3d
 template:
   bootstrap: 5
 
@@ -13,3 +13,11 @@ figures:
   fig.asp: 1
   bg: NA
   other.parameters: []
+
+navbar:
+  structure:
+    left: [intro, reference, articles, tutorials, news, coverage]
+  components:
+    coverage:
+      text: Coverage
+      href: coverage/index.html
