@@ -25,6 +25,8 @@ knitr::opts_chunk$set(
 tree3d: 3D Tree Models <img src="man/figures/tree3d_hexlogo_small.png" align="right" />
 =========================================================
 
+[![Test coverage](https://tylermorganwall.github.io/tree3d/coverage/coverage.svg)](https://tylermorganwall.github.io/tree3d/coverage/)
+
 `tree3d` is an R package that provides highly customizable 3D tree models for data visualization and 3D scene creation. `tree3d` allows you to generate tree models as OBJ files, which can then easily be integrated into your data visualization, animation, or 3D rendering workflows.
 
 ## Features
