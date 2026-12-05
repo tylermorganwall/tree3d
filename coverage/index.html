@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+<link href="lib/covr-report-4.1.0/report.css" rel="stylesheet" />
+<script src="lib/covr-report-4.1.0/theme.js"></script>
+<script src="lib/covr-report-4.1.0/report.js"></script>
+<script src="lib/covr-highlight.js-11.11.1/highlight.min.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+</head>
+<body>
+<style type="text/css">/* The page of a standalone report: the report is in a centered column taking
+   two thirds of wide screens */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+  color: #333;
+  background-color: #fff;
+}
+
+a {
+  color: #337ab7;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #23527c;
+  text-decoration: underline;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.covr-page {
+  padding: 0 30px;
+}
+
+@media (min-width: 992px) {
+  .covr-page {
+    width: 66.66666667%;
+    margin-left: 16.66666667%;
+  }
+}
+
+/* The page uses the dark theme along with the report */
+html.covr-dark {
+  color-scheme: dark;
+}
+
+html.covr-dark body {
+  background-color: #212529;
+  color: #dee2e6;
+}</style>
+<div class="covr-page">
+  <div class="covr-report covr-colors-51bd73cd">
+    <style>.covr-report.covr-colors-51bd73cd table tr.covered td{
+  background-color:rgba(95,151,68,0.3)
+}
+.covr-report.covr-colors-51bd73cd table tr:hover.covered .num{
+  background-color:rgba(95,151,68,0.7)
+}
+.covr-report.covr-colors-51bd73cd table tr.covered:hover td{
+  -webkit-box-shadow:0 -2px 0 0 #5f9744 inset;
+  -moz-box-shadow:0 -2px 0 0 #5f9744 inset;
+  box-shadow:0 -2px 0 0 #5f9744 inset
+}
+.covr-report.covr-colors-51bd73cd table tr.missed td{
+  background-color:rgba(185,73,71,0.3)
+}
+.covr-report.covr-colors-51bd73cd table tr:hover.missed .num{
+  background-color:rgba(185,73,71,0.7)
+}
+.covr-report.covr-colors-51bd73cd table tr.missed:hover td{
+  -webkit-box-shadow:0 -2px 0 0 #b94947 inset;
+  -moz-box-shadow:0 -2px 0 0 #b94947 inset;
+  box-shadow:0 -2px 0 0 #b94947 inset
+}
+.covr-report.covr-colors-51bd73cd{
+  --covr-bar-high:#edfde7;
+  --covr-bar-mid:#f9ffe5;
+  --covr-bar-low:#fcece9;
+}
+html.covr-dark .covr-report.covr-colors-51bd73cd{
+  --covr-bar-high:#374e33;
+  --covr-bar-mid:#2c3a2e;
+  --covr-bar-low:#583234;
+}
+</style>
+    <div class="covr-header">
+      <h2>tree3d coverage - 75.73%</h2>
+      <button type="button" class="covr-theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode"><svg class="covr-icon-moon" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor" d="M8.14 1.5A6.5 6.5 0 1 0 14.5 7.86A4.5 4.5 0 0 1 8.14 1.5Z"/></svg><svg class="covr-icon-sun" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3"/></svg></button>
+    </div>
+    <div class="covr-tabset">
+      <ul class="covr-tabs">
+        <li class="active">
+          <a href="#" data-value="Files">Files</a>
+        </li>
+        <li>
+          <a href="#" data-value="Source">Source</a>
+        </li>
+      </ul>
+      <div class="covr-tab-content">
+        <div class="covr-tab-pane active" data-value="Files">
+          <div class="covr-file-table-scroll">
+            <table class="covr-file-table">
+              <thead>
+                <tr>
+                  <th aria-sort="none">
+                    <button type="button" class="covr-sort">File</button>
+                  </th>
+                  <th class="covr-num" aria-sort="none">
+                    <button type="button" class="covr-sort">Lines</button>
+                  </th>
+                  <th class="covr-num" aria-sort="none">
+                    <button type="button" class="covr-sort">Relevant</button>
+                  </th>
+                  <th class="covr-num" aria-sort="none">
+                    <button type="button" class="covr-sort">Covered</button>
+                  </th>
+                  <th class="covr-num" aria-sort="none">
+                    <button type="button" class="covr-sort">Missed</button>
+                  </th>
+                  <th class="covr-num" title="Average number of times each relevant line was run" aria-sort="none">
+                    <button type="button" class="covr-sort">Hits/line</button>
+                  </th>
+                  <th class="covr-num" aria-sort="none">
+                    <button type="button" class="covr-sort">Coverage</button>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="covr-file" data-sort="R/zzz.R">
+                    <a href="#" class="covr-file-link">R/<wbr>zzz.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="55">55</td>
+                  <td class="covr-num" data-sort="44">44</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="44">44</td>
+                  <td class="covr-num" data-sort="0.0">0.0</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-low) 0.00%, transparent 0.00%)" data-sort="0.00">0.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/write_tree_to_obj.R">
+                    <a href="#" class="covr-file-link">R/<wbr>write_tree_to_obj.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="26">26</td>
+                  <td class="covr-num" data-sort="5">5</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="5">5</td>
+                  <td class="covr-num" data-sort="0.0">0.0</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-low) 0.00%, transparent 0.00%)" data-sort="0.00">0.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/util-pkgdown.R">
+                    <a href="#" class="covr-file-link">R/<wbr>util-pkgdown.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="13">13</td>
+                  <td class="covr-num" data-sort="1">1</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="1">1</td>
+                  <td class="covr-num" data-sort="0.0">0.0</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-low) 0.00%, transparent 0.00%)" data-sort="0.00">0.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/get_trunk_file.R">
+                    <a href="#" class="covr-file-link">R/<wbr>get_trunk_file.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="27">27</td>
+                  <td class="covr-num" data-sort="7">7</td>
+                  <td class="covr-num" data-sort="3">3</td>
+                  <td class="covr-num" data-sort="4">4</td>
+                  <td class="covr-num" data-sort="0.9">0.9</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-low) 42.86%, transparent 42.86%)" data-sort="42.86">42.86%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/tree_mesh.R">
+                    <a href="#" class="covr-file-link">R/<wbr>tree_mesh.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="292">292</td>
+                  <td class="covr-num" data-sort="40">40</td>
+                  <td class="covr-num" data-sort="38">38</td>
+                  <td class="covr-num" data-sort="2">2</td>
+                  <td class="covr-num" data-sort="0.9">0.9</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-high) 95.00%, transparent 95.00%)" data-sort="95.00">95.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/get_flat_crown_file.R">
+                    <a href="#" class="covr-file-link">R/<wbr>get_flat_crown_file.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="80">80</td>
+                  <td class="covr-num" data-sort="42">42</td>
+                  <td class="covr-num" data-sort="40">40</td>
+                  <td class="covr-num" data-sort="2">2</td>
+                  <td class="covr-num" data-sort="1.9">1.9</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-high) 95.24%, transparent 95.24%)" data-sort="95.24">95.24%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/get_tree_data.R">
+                    <a href="#" class="covr-file-link">R/<wbr>get_tree_data.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="60">60</td>
+                  <td class="covr-num" data-sort="39">39</td>
+                  <td class="covr-num" data-sort="39">39</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="2.9">2.9</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-high) 100.00%, transparent 100.00%)" data-sort="100.00">100.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/get_solid_crown_file.R">
+                    <a href="#" class="covr-file-link">R/<wbr>get_solid_crown_file.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="66">66</td>
+                  <td class="covr-num" data-sort="30">30</td>
+                  <td class="covr-num" data-sort="30">30</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="1.9">1.9</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-high) 100.00%, transparent 100.00%)" data-sort="100.00">100.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/generate_tree_color.R">
+                    <a href="#" class="covr-file-link">R/<wbr>generate_tree_color.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="43">43</td>
+                  <td class="covr-num" data-sort="24">24</td>
+                  <td class="covr-num" data-sort="24">24</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="1.0">1.0</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-high) 100.00%, transparent 100.00%)" data-sort="100.00">100.00%</td>
+                </tr>
+                <tr>
+                  <td class="covr-file" data-sort="R/get_crown_file.R">
+                    <a href="#" class="covr-file-link">R/<wbr>get_crown_file.R</a>
+                  </td>
+                  <td class="covr-num" data-sort="46">46</td>
+                  <td class="covr-num" data-sort="7">7</td>
+                  <td class="covr-num" data-sort="7">7</td>
+                  <td class="covr-num" data-sort="0">0</td>
+                  <td class="covr-num" data-sort="1.7">1.7</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-high) 100.00%, transparent 100.00%)" data-sort="100.00">100.00%</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td class="covr-file" data-sort="Total">Total</td>
+                  <td class="covr-num" data-sort="708">708</td>
+                  <td class="covr-num" data-sort="239">239</td>
+                  <td class="covr-num" data-sort="181">181</td>
+                  <td class="covr-num" data-sort="58">58</td>
+                  <td class="covr-num" data-sort="1.4">1.4</td>
+                  <td class="covr-num" style="background:linear-gradient(90deg, var(--covr-bar-mid) 75.73%, transparent 75.73%)" data-sort="75.73">75.73%</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+        <div class="covr-tab-pane" data-value="Source"><div class="covr-files"><div data-file="R/tree_mesh.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@title Generate a Tree Mesh</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@description This function generates a tree model and transforms it into a `ray_mesh` object or an OBJ file.</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' The tree model consists of two main parts: the crown (leafy part) and the trunk. Both parts can be customized according</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' to a range of preset types, as well as full control over the tree's colors and dimensions.</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' The tree model can be positioned, scaled, and rotated in 3D space.</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param crown_type Default `"oval"`. Crown type (the leafy part of the tree). Full list of options:</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| **3D/Flat**  | **Name**           | **Crown Color**                            | **Trunk Ratio** |</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| :----------: | :----------------: | :----------------------------------------: | :-------------: |</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Both         | `"columnar"`       | `"#A2C683"` \figure{columnarsquare.png}   | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Both         | `"pyramidal1"`     | `"#066038"` \figure{pyramidal1square.png} | 1/6             |</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Both         | `"pyramidal2"`     | `"#447765"` \figure{pyramidal2square.png} | 1/6             |</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Both         | `"weeping"`        | `"#CBD362"` \figure{weepingsquare.png}    | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Both         | `"spreading1"`     | `"#CCB471"` \figure{spreading1square.png} | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Both         | `"oval"`           | `"#7CB262"` \figure{ovalsquare.png}       | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Flat-only    | `"palm"`           | `"#DB8952"` \figure{palmsquare.png}       | 1/2             |</pre></td></tr>
+<tr class="never"><td class="num">18</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Flat-only    | `"rounded"`        | `"#E0A854"` \figure{roundedsquare.png}    | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">19</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Flat-only    | `"spreading2"`     | `"#75C165"` \figure{spreading2square.png} | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">20</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'| Flat-only    | `"vase"`           | `"#AECCB1"` \figure{vasesquare.png}       | 1/3             |</pre></td></tr>
+<tr class="never"><td class="num">21</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param solid Default `FALSE`. Whether the crown should be a solid mesh (`TRUE`), or a collection of flat</pre></td></tr>
+<tr class="never"><td class="num">22</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' 2D planes (`FALSE`).</pre></td></tr>
+<tr class="never"><td class="num">23</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param position Default `c(0,0,0)`. A length-3 numeric vector specifying the X, Y, and Z coordinates of the tree mesh in 3D space.</pre></td></tr>
+<tr class="never"><td class="num">24</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param angle Default `0`. Amount of rotation around the y-axis for the tree.</pre></td></tr>
+<tr class="never"><td class="num">25</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param resolution Default `"medium"`. String indicating the level of detail of the tree mesh. All options:</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"low"`</pre></td></tr>
+<tr class="never"><td class="num">27</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"medium"`</pre></td></tr>
+<tr class="never"><td class="num">28</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"high`</pre></td></tr>
+<tr class="never"><td class="num">29</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param filename Default `NULL`. File name of the OBJ file, if saving the mesh to a local file.</pre></td></tr>
+<tr class="never"><td class="num">30</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param tree_height Default `1`. A numeric value setting the total height of the tree.</pre></td></tr>
+<tr class="never"><td class="num">31</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param trunk_height_ratio Default `NULL`. A numeric value specifying the ratio of the trunk height to the total height of the tree. If not provided, default values for each tree type will be used.</pre></td></tr>
+<tr class="never"><td class="num">32</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param crown_width_ratio Default `1`. A numeric value specifying the ratio of the crown width to the crown height.</pre></td></tr>
+<tr class="never"><td class="num">33</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param crown_height Default `NULL`. A numeric value setting the height of the crown. If not provided, it is calculated based on the tree height and trunk height ratio.</pre></td></tr>
+<tr class="never"><td class="num">34</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param crown_width Default `NULL`. A numeric value setting the diameter of the crown. If not provided, it is calculated based on the crown height and crown width ratio.</pre></td></tr>
+<tr class="never"><td class="num">35</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param trunk_height Default `NULL`. A numeric value setting the height of the trunk. If not provided, it is calculated based on the tree height and trunk height ratio.</pre></td></tr>
+<tr class="never"><td class="num">36</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param trunk_width Default `NULL`. A numeric value setting the diameter of the trunk. If not provided, this is set to 1/10th the crown width.</pre></td></tr>
+<tr class="never"><td class="num">37</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param crown_color Default `NA`, use default for crown type. A string specifying the hex code of the crown color.</pre></td></tr>
+<tr class="never"><td class="num">38</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param trunk_color Default `"#8C6F5B"`. A string specifying the hex code of the trunk color.</pre></td></tr>
+<tr class="never"><td class="num">39</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param diffuse_intensity Default `1.0`. A numeric value controlling the amount of diffuse (shaded) color included in the model.</pre></td></tr>
+<tr class="never"><td class="num">40</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param ambient_intensity Default `0.2`. A numeric value controlling the amount of ambient (constant) color included in the model.</pre></td></tr>
+<tr class="never"><td class="num">41</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@export</pre></td></tr>
+<tr class="never"><td class="num">42</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">43</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@return `ray_mesh` list object</pre></td></tr>
+<tr class="never"><td class="num">44</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@examples</pre></td></tr>
+<tr class="never"><td class="num">45</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Load a tree and render it</pre></td></tr>
+<tr class="never"><td class="num">46</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'library(rayvertex)</pre></td></tr>
+<tr class="never"><td class="num">47</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'render_tree_example = function(example_tree_mesh) {</pre></td></tr>
+<tr class="never"><td class="num">48</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  example_tree_mesh |&gt;</pre></td></tr>
+<tr class="never"><td class="num">49</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'    add_shape(xz_rect_mesh(c(0,0,-9),</pre></td></tr>
+<tr class="never"><td class="num">50</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                           material = material_list(diffuse="tan",</pre></td></tr>
+<tr class="never"><td class="num">51</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                           ambient = "grey", diffuse_intensity = 0.7,</pre></td></tr>
+<tr class="never"><td class="num">52</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                           ambient_intensity = 0.6),</pre></td></tr>
+<tr class="never"><td class="num">53</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                           scale=25)) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">54</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'    rasterize_scene(lookat=c(0,0.5,0),</pre></td></tr>
+<tr class="never"><td class="num">55</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    light_info = directional_light(c(0.3,1,1), intensity = 0.7),</pre></td></tr>
+<tr class="never"><td class="num">56</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    lookfrom=c(0,3,10),</pre></td></tr>
+<tr class="never"><td class="num">57</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    fov=8,</pre></td></tr>
+<tr class="never"><td class="num">58</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    shadow_map_dims = 2, shadow_map_bias = 0.0005,</pre></td></tr>
+<tr class="never"><td class="num">59</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    width = 800, height = 800,</pre></td></tr>
+<tr class="never"><td class="num">60</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    #fsaa = 4, ssao = TRUE, ssao_intensity = 1,</pre></td></tr>
+<tr class="never"><td class="num">61</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'                    background = "lightblue")</pre></td></tr>
+<tr class="never"><td class="num">62</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">63</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">64</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Render a basic 3D crown</pre></td></tr>
+<tr class="never"><td class="num">65</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">66</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">67</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">68</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">69</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">70</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">71</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Render the 2D planar version</pre></td></tr>
+<tr class="never"><td class="num">72</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">73</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">74</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">75</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">76</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">77</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">78</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Adjust the trunk/crown proportions of the overall tree using ratios</pre></td></tr>
+<tr class="never"><td class="num">79</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">80</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          tree_height = 1,</pre></td></tr>
+<tr class="never"><td class="num">81</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_height_ratio = 1/5,</pre></td></tr>
+<tr class="never"><td class="num">82</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          crown_width_ratio = 1.25,</pre></td></tr>
+<tr class="never"><td class="num">83</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_width = 0.125,</pre></td></tr>
+<tr class="never"><td class="num">84</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">85</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">86</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">87</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">88</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">89</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">90</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">91</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#The crown width is set proportional to the crown height (not the overall tree)</pre></td></tr>
+<tr class="never"><td class="num">92</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">93</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          tree_height = 1,</pre></td></tr>
+<tr class="never"><td class="num">94</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_height_ratio = 2/3,</pre></td></tr>
+<tr class="never"><td class="num">95</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          crown_width_ratio = 1,</pre></td></tr>
+<tr class="never"><td class="num">96</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_width = 0.075,</pre></td></tr>
+<tr class="never"><td class="num">97</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">98</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">99</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">100</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">101</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">102</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">103</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Set the trunk and crown dimensions directly</pre></td></tr>
+<tr class="never"><td class="num">104</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">105</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_height = 0.25,</pre></td></tr>
+<tr class="never"><td class="num">106</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_width = 0.05,</pre></td></tr>
+<tr class="never"><td class="num">107</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          crown_height = 0.75,</pre></td></tr>
+<tr class="never"><td class="num">108</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          crown_width = 0.33,</pre></td></tr>
+<tr class="never"><td class="num">109</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">110</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">111</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">112</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">113</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">114</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Change the crown and trunk color</pre></td></tr>
+<tr class="never"><td class="num">115</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">116</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">117</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          crown_color = "orange",</pre></td></tr>
+<tr class="never"><td class="num">118</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          trunk_color = "tan",</pre></td></tr>
+<tr class="never"><td class="num">119</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">120</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">121</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">122</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">123</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Render different tree types, both 2D and 3D versions</pre></td></tr>
+<tr class="never"><td class="num">124</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">125</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">126</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">127</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">128</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">129</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">130</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("columnar",</pre></td></tr>
+<tr class="never"><td class="num">131</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">132</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">133</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">134</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">135</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">136</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("pyramidal1",</pre></td></tr>
+<tr class="never"><td class="num">137</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">138</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">139</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">140</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">141</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">142</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("pyramidal1",</pre></td></tr>
+<tr class="never"><td class="num">143</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">144</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">145</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">146</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">147</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">148</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("pyramidal2",</pre></td></tr>
+<tr class="never"><td class="num">149</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">150</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">151</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">152</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">153</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">154</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("pyramidal2",</pre></td></tr>
+<tr class="never"><td class="num">155</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">156</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">157</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">158</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">159</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">160</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("weeping",</pre></td></tr>
+<tr class="never"><td class="num">161</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">162</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">163</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">164</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">165</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">166</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("weeping",</pre></td></tr>
+<tr class="never"><td class="num">167</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">168</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">169</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">170</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">171</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">172</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("spreading1",</pre></td></tr>
+<tr class="never"><td class="num">173</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">174</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">175</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">176</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">177</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">178</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("spreading1",</pre></td></tr>
+<tr class="never"><td class="num">179</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">180</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">181</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">182</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">183</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">184</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("oval",</pre></td></tr>
+<tr class="never"><td class="num">185</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">186</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">187</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">188</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">189</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">190</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("oval",</pre></td></tr>
+<tr class="never"><td class="num">191</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">192</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">193</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">194</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">195</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">196</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("palm",</pre></td></tr>
+<tr class="never"><td class="num">197</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">198</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">199</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">200</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">201</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">202</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("rounded",</pre></td></tr>
+<tr class="never"><td class="num">203</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">204</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">205</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">206</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">207</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">208</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("spreading2",</pre></td></tr>
+<tr class="never"><td class="num">209</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">210</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">211</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">212</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">213</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'if(run_documentation()) {</pre></td></tr>
+<tr class="never"><td class="num">214</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree_mesh("vase",</pre></td></tr>
+<tr class="never"><td class="num">215</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">216</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'          ambient_intensity = 0.3) |&gt;</pre></td></tr>
+<tr class="never"><td class="num">217</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'  render_tree_example()</pre></td></tr>
+<tr class="never"><td class="num">218</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'}</pre></td></tr>
+<tr class="never"><td class="num">219</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">tree_mesh = function(crown_type = "oval",</pre></td></tr>
+<tr class="never"><td class="num">220</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     position = c(0,0,0),</pre></td></tr>
+<tr class="never"><td class="num">221</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     angle = 0,</pre></td></tr>
+<tr class="never"><td class="num">222</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     solid = FALSE,</pre></td></tr>
+<tr class="never"><td class="num">223</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     resolution = "medium",</pre></td></tr>
+<tr class="never"><td class="num">224</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     filename = NULL,</pre></td></tr>
+<tr class="never"><td class="num">225</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     tree_height  = 1,</pre></td></tr>
+<tr class="never"><td class="num">226</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     trunk_height_ratio = NULL,</pre></td></tr>
+<tr class="never"><td class="num">227</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     crown_width_ratio = 1,</pre></td></tr>
+<tr class="never"><td class="num">228</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     crown_height = NULL,</pre></td></tr>
+<tr class="never"><td class="num">229</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     crown_width = NULL,</pre></td></tr>
+<tr class="never"><td class="num">230</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     trunk_height = NULL,</pre></td></tr>
+<tr class="never"><td class="num">231</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     trunk_width = NULL,</pre></td></tr>
+<tr class="never"><td class="num">232</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     crown_color = NA,</pre></td></tr>
+<tr class="never"><td class="num">233</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     trunk_color = "#8C6F5B",</pre></td></tr>
+<tr class="never"><td class="num">234</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     diffuse_intensity = 1.0,</pre></td></tr>
+<tr class="never"><td class="num">235</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                     ambient_intensity = 0.2) {</pre></td></tr>
+<tr class="covered"><td class="num">236</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(solid) {</pre></td></tr>
+<tr class="missed"><td class="num">237</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    crown_file = get_solid_crown_file(crown_type, resolution, offset_origin = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">238</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  } else {</pre></td></tr>
+<tr class="covered"><td class="num">239</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    crown_file = get_flat_crown_file(crown_type, resolution, offset_origin = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">240</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">241</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="covered"><td class="num">242</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(is.na(crown_color)) {</pre></td></tr>
+<tr class="covered"><td class="num">243</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    crown_color = get_default_tree_color(crown_type)</pre></td></tr>
+<tr class="never"><td class="num">244</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">245</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_data = get_tree_data()</pre></td></tr>
+<tr class="covered"><td class="num">246</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(is.null(trunk_height_ratio)) {</pre></td></tr>
+<tr class="covered"><td class="num">247</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    default_ratio = tree_data$trunk_crown_ratio[which(tree_data$name == crown_type)]</pre></td></tr>
+<tr class="covered"><td class="num">248</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    trunk_height_ratio = default_ratio</pre></td></tr>
+<tr class="never"><td class="num">249</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">250</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="never"><td class="num">251</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  #Define crown dimensions</pre></td></tr>
+<tr class="covered"><td class="num">252</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(is.null(crown_height)) {</pre></td></tr>
+<tr class="covered"><td class="num">253</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    stopifnot(trunk_height_ratio &lt; 1 &amp;&amp; trunk_height_ratio &gt;= 0)</pre></td></tr>
+<tr class="covered"><td class="num">254</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    crown_height = (1 - trunk_height_ratio) * tree_height</pre></td></tr>
+<tr class="never"><td class="num">255</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">256</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(is.null(crown_width)) {</pre></td></tr>
+<tr class="covered"><td class="num">257</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    crown_width = crown_height * crown_width_ratio</pre></td></tr>
+<tr class="never"><td class="num">258</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">259</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="never"><td class="num">260</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  #Define trunk dimensions</pre></td></tr>
+<tr class="covered"><td class="num">261</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(is.null(trunk_height)) {</pre></td></tr>
+<tr class="covered"><td class="num">262</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    trunk_height = trunk_height_ratio * tree_height</pre></td></tr>
+<tr class="never"><td class="num">263</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">264</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(is.null(trunk_width)) {</pre></td></tr>
+<tr class="covered"><td class="num">265</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    trunk_width = crown_width / 10</pre></td></tr>
+<tr class="never"><td class="num">266</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">267</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="covered"><td class="num">268</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  crown_mesh = rayvertex::obj_mesh(crown_file,</pre></td></tr>
+<tr class="covered"><td class="num">269</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                   material = rayvertex::material_list(diffuse = crown_color,</pre></td></tr>
+<tr class="covered"><td class="num">270</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       ambient = crown_color,</pre></td></tr>
+<tr class="covered"><td class="num">271</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       diffuse_intensity = diffuse_intensity,</pre></td></tr>
+<tr class="covered"><td class="num">272</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       ambient_intensity = ambient_intensity,</pre></td></tr>
+<tr class="covered"><td class="num">273</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       culling = "none", two_sided = TRUE)) |&gt;</pre></td></tr>
+<tr class="covered"><td class="num">274</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    rayvertex::scale_mesh(scale = c(crown_width,crown_height,crown_width)) |&gt;</pre></td></tr>
+<tr class="covered"><td class="num">275</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    rayvertex::translate_mesh(position = c(0,trunk_height,0))</pre></td></tr>
+<tr class="never"><td class="num">276</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="covered"><td class="num">277</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  trunk_mesh = rayvertex::obj_mesh(get_trunk_file(offset = TRUE),</pre></td></tr>
+<tr class="covered"><td class="num">278</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                   material = rayvertex::material_list(diffuse = trunk_color,</pre></td></tr>
+<tr class="covered"><td class="num">279</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       diffuse_intensity = diffuse_intensity,</pre></td></tr>
+<tr class="covered"><td class="num">280</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       ambient_intensity = ambient_intensity,</pre></td></tr>
+<tr class="covered"><td class="num">281</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                                                       ambient = trunk_color)) |&gt;</pre></td></tr>
+<tr class="covered"><td class="num">282</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    rayvertex::scale_mesh(scale = c(trunk_width,</pre></td></tr>
+<tr class="covered"><td class="num">283</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                    trunk_height,</pre></td></tr>
+<tr class="covered"><td class="num">284</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                                    trunk_width))</pre></td></tr>
+<tr class="covered"><td class="num">285</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_full = rayvertex::add_shape(crown_mesh, trunk_mesh) |&gt;</pre></td></tr>
+<tr class="covered"><td class="num">286</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    rayvertex::rotate_mesh(angle = c(0,angle,0)) |&gt;</pre></td></tr>
+<tr class="covered"><td class="num">287</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    rayvertex::translate_mesh(position)</pre></td></tr>
+<tr class="covered"><td class="num">288</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  if(!is.null(filename)) {</pre></td></tr>
+<tr class="missed"><td class="num">289</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    rayvertex::write_scene_to_obj(tree_full, filename)</pre></td></tr>
+<tr class="never"><td class="num">290</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">291</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  return(tree_full)</pre></td></tr>
+<tr class="never"><td class="num">292</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/get_solid_crown_file.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@title Get a Solid 3D Crown File</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@description Generate a specific 3D representation of a tree crown,</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'given the parameters for the type of tree crown, the desired level of detail</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'or resolution, and whether or not to offset the crown to align it with the</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'trunk at the origin.</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param tree Default `"oval"`. Crown type. Full list of options:</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"columnar`"</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal1`"</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal2`"</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"oval`"</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading1`"</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"weeping`"</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param resolution Default `"medium"`. Level of detail of the tree mesh. All options:</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"low"`</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"medium"`</pre></td></tr>
+<tr class="never"><td class="num">18</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"high`</pre></td></tr>
+<tr class="never"><td class="num">19</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param offset_origin Default `TRUE`. Whether to offset the crown so that the bottom of the</pre></td></tr>
+<tr class="never"><td class="num">20</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree will be exactly at the origin, aligning it with the trunk.</pre></td></tr>
+<tr class="never"><td class="num">21</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@export</pre></td></tr>
+<tr class="never"><td class="num">22</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">23</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@return Filename of OBJ file (as `.txt` file)</pre></td></tr>
+<tr class="never"><td class="num">24</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@examples</pre></td></tr>
+<tr class="never"><td class="num">25</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Load an arrow OBJ</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'get_solid_crown_file(tree = "oval", resolution = "high")</pre></td></tr>
+<tr class="never"><td class="num">27</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">get_solid_crown_file = function(tree = "oval",</pre></td></tr>
+<tr class="never"><td class="num">28</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                                resolution = "medium",</pre></td></tr>
+<tr class="never"><td class="num">29</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                                offset_origin = TRUE) {</pre></td></tr>
+<tr class="covered"><td class="num">30</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_types = c("Columnar",</pre></td></tr>
+<tr class="covered"><td class="num">31</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Pyramidal1",</pre></td></tr>
+<tr class="covered"><td class="num">32</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Pyramidal2",</pre></td></tr>
+<tr class="covered"><td class="num">33</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Oval",</pre></td></tr>
+<tr class="covered"><td class="num">34</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Spreading1",</pre></td></tr>
+<tr class="covered"><td class="num">35</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Weeping")</pre></td></tr>
+<tr class="covered"><td class="num">36</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_types = tolower(tree_types)</pre></td></tr>
+<tr class="covered"><td class="num">37</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_files =  c("columnar_crown_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">38</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "evergreen_1_crown_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">39</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "evergreen_2_crown_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">40</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "oval_crown_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">41</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "spreading_1_crown_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">42</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "weeping_crown_clean.txt" )</pre></td></tr>
+<tr class="never"><td class="num">43</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="covered"><td class="num">44</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  if(offset_origin) {</pre></td></tr>
+<tr class="covered"><td class="num">45</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">    tree_files =  c("columnar_crown_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">46</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "evergreen_1_crown_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">47</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "evergreen_2_crown_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">48</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "oval_crown_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">49</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "spreading_1_crown_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">50</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "weeping_crown_clean_offset.txt" )</pre></td></tr>
+<tr class="never"><td class="num">51</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">52</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree = tolower(tree)</pre></td></tr>
+<tr class="covered"><td class="num">53</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  resolution = tolower(resolution)</pre></td></tr>
+<tr class="covered"><td class="num">54</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  stopifnot(resolution %in% c("low","medium","high"))</pre></td></tr>
+<tr class="covered"><td class="num">55</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  resolution_dir = paste0(resolution, "res")</pre></td></tr>
+<tr class="never"><td class="num">56</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="covered"><td class="num">57</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  stopifnot(length(tree) == 1)</pre></td></tr>
+<tr class="covered"><td class="num">58</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  if(!tree %in% tree_types) {</pre></td></tr>
+<tr class="covered"><td class="num">59</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    stop("`tree` must be one of the following: c(",</pre></td></tr>
+<tr class="covered"><td class="num">60</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">         paste0(tree_types,collapse = ", "),</pre></td></tr>
+<tr class="never"><td class="num">61</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">         ")")</pre></td></tr>
+<tr class="never"><td class="num">62</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">63</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_file = tree_files[which(tree == tree_types)]</pre></td></tr>
+<tr class="covered"><td class="num">64</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  system.file("extdata",resolution_dir,tree_file, package="tree3d", mustWork = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">65</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+<tr class="never"><td class="num">66</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+</tbody></table></div>
+<div data-file="R/get_trunk_file.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @title Get Trunk File</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @description This function retrieves a trunk OBJ file. The trunk OBJ file can be used to create a tree trunk in a 3D scene. The function has an option to scale the trunk model based on the radius.</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param scaled Default `TRUE`. This parameter determines whether the trunk model should be scaled from a radius of 0.1 to 1. If TRUE, the trunk model will be scaled; otherwise, it will use the original size.</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param offset Default `TRUE`. This parameter determines whether the trunk model should be offset to start at the origin, or centered at the origin (`FALSE`).</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @export</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @return Returns the filename of the selected OBJ file (as a .txt file) for the tree trunk. This file can be used to create tree trunk models in a 3D scene.</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @examples</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' # Fetch an trunk OBJ path</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' get_trunk_file()</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">get_trunk_file = function(scaled = TRUE, offset = TRUE) {</pre></td></tr>
+<tr class="covered"><td class="num">14</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  if(!scaled) {</pre></td></tr>
+<tr class="missed"><td class="num">15</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    if(!offset) {</pre></td></tr>
+<tr class="missed"><td class="num">16</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      system.file("extdata", "trunk", "trunk_clean.txt", package="tree3d", mustWork = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">    } else {</pre></td></tr>
+<tr class="missed"><td class="num">18</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      system.file("extdata", "trunk", "trunk_clean_offset.txt", package="tree3d", mustWork = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">19</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">    }</pre></td></tr>
+<tr class="never"><td class="num">20</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  } else {</pre></td></tr>
+<tr class="covered"><td class="num">21</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">    if(!offset) {</pre></td></tr>
+<tr class="missed"><td class="num">22</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      system.file("extdata", "trunk", "trunk_clean_scaled.txt", package="tree3d", mustWork = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">23</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">    } else {</pre></td></tr>
+<tr class="covered"><td class="num">24</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">      system.file("extdata", "trunk", "trunk_clean_scaled_offset.txt", package="tree3d", mustWork = TRUE)</pre></td></tr>
+<tr class="never"><td class="num">25</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">    }</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">27</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/zzz.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"># Generates pre-offset versions of crown and trunk files</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">.onLoad &lt;- function(libname, pkgname) {</pre></td></tr>
+<tr class="missed"><td class="num">3</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  sys_pkg_files = list.files(system.file("extdata", package = "tree3d"),</pre></td></tr>
+<tr class="missed"><td class="num">4</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                             recursive = TRUE, full.names = T)</pre></td></tr>
+<tr class="missed"><td class="num">5</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  pkg_files = grep(sys_pkg_files, pattern='trunk|offset|zip|scaled', invert=TRUE, value=TRUE)</pre></td></tr>
+<tr class="missed"><td class="num">6</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  offset_paths = sprintf("%s%s.txt", tools::file_path_sans_ext(pkg_files),"_offset")</pre></td></tr>
+<tr class="missed"><td class="num">7</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  for(i in seq_len(length(offset_paths))) {</pre></td></tr>
+<tr class="missed"><td class="num">8</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    if(!file.exists(offset_paths[i]) &amp;&amp; file.exists(pkg_files[i])) {</pre></td></tr>
+<tr class="missed"><td class="num">9</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      tree_data = tree_mesh_data[which(basename(pkg_files[i]) == tree_mesh_data$filename), ]</pre></td></tr>
+<tr class="missed"><td class="num">10</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      trunk_offset = -tree_data$trunk_start</pre></td></tr>
+<tr class="missed"><td class="num">11</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      rayvertex::obj_mesh(pkg_files[i],</pre></td></tr>
+<tr class="missed"><td class="num">12</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          position = c(0, trunk_offset, 0),</pre></td></tr>
+<tr class="missed"><td class="num">13</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          material = NULL) |&gt;</pre></td></tr>
+<tr class="missed"><td class="num">14</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">        write_tree_to_obj(offset_paths[i],</pre></td></tr>
+<tr class="missed"><td class="num">15</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          materials = FALSE,</pre></td></tr>
+<tr class="missed"><td class="num">16</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          fileext = ".txt")</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">    }</pre></td></tr>
+<tr class="never"><td class="num">18</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="missed"><td class="num">19</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  trunk_file_path = grep(sys_pkg_files, pattern = 'trunk_clean.txt',</pre></td></tr>
+<tr class="missed"><td class="num">20</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                         invert = FALSE, value = TRUE)</pre></td></tr>
+<tr class="missed"><td class="num">21</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  trunk_file_path = grep(trunk_file_path, pattern='scaled', invert=TRUE, value=TRUE)</pre></td></tr>
+<tr class="never"><td class="num">22</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="missed"><td class="num">23</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  scaled_trunk_path = sprintf("%s%s.txt",</pre></td></tr>
+<tr class="missed"><td class="num">24</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                              tools::file_path_sans_ext(trunk_file_path),</pre></td></tr>
+<tr class="missed"><td class="num">25</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                              "_scaled")</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="missed"><td class="num">27</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  if(!file.exists(scaled_trunk_path)) {</pre></td></tr>
+<tr class="missed"><td class="num">28</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    rayvertex::obj_mesh(trunk_file_path,</pre></td></tr>
+<tr class="missed"><td class="num">29</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                        scale = c(10, 1, 10),</pre></td></tr>
+<tr class="missed"><td class="num">30</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                        material = NULL) |&gt;</pre></td></tr>
+<tr class="missed"><td class="num">31</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      write_tree_to_obj(scaled_trunk_path,</pre></td></tr>
+<tr class="missed"><td class="num">32</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                        materials = FALSE,</pre></td></tr>
+<tr class="missed"><td class="num">33</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                        fileext = ".txt")</pre></td></tr>
+<tr class="never"><td class="num">34</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="missed"><td class="num">35</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  sys_pkg_files = list.files(system.file("extdata", package = "tree3d"),</pre></td></tr>
+<tr class="missed"><td class="num">36</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                             recursive = TRUE, full.names = T)</pre></td></tr>
+<tr class="missed"><td class="num">37</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  trunk_file_path = grep(sys_pkg_files, pattern = 'trunk',</pre></td></tr>
+<tr class="missed"><td class="num">38</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                         invert = FALSE, value = TRUE)</pre></td></tr>
+<tr class="missed"><td class="num">39</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  trunk_file_path = grep(trunk_file_path, pattern='offset', invert=TRUE, value=TRUE)</pre></td></tr>
+<tr class="never"><td class="num">40</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="missed"><td class="num">41</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  offset_trunk_path = sprintf("%s%s.txt",</pre></td></tr>
+<tr class="missed"><td class="num">42</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                              tools::file_path_sans_ext(trunk_file_path),</pre></td></tr>
+<tr class="missed"><td class="num">43</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                              "_offset")</pre></td></tr>
+<tr class="missed"><td class="num">44</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  for(i in seq_len(length(trunk_file_path))) {</pre></td></tr>
+<tr class="missed"><td class="num">45</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    if(!file.exists(offset_trunk_path[i])) {</pre></td></tr>
+<tr class="missed"><td class="num">46</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">      rayvertex::obj_mesh(trunk_file_path[i],</pre></td></tr>
+<tr class="missed"><td class="num">47</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          position = c(0, 0.5, 0),</pre></td></tr>
+<tr class="missed"><td class="num">48</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          material = NULL) |&gt;</pre></td></tr>
+<tr class="missed"><td class="num">49</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">        write_tree_to_obj(offset_trunk_path[i],</pre></td></tr>
+<tr class="missed"><td class="num">50</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          materials = FALSE,</pre></td></tr>
+<tr class="missed"><td class="num">51</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                          fileext = ".txt")</pre></td></tr>
+<tr class="never"><td class="num">52</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">    }</pre></td></tr>
+<tr class="never"><td class="num">53</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="missed"><td class="num">54</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  return(invisible())</pre></td></tr>
+<tr class="never"><td class="num">55</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/get_flat_crown_file.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@title Get a Flat 3D Crown File</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@description Generate a specific 3D representation of a planar tree crown,</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'given the parameters for the type of tree crown, the desired level of detail</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'or resolution, and whether or not to offset the crown to align it with the</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'trunk at the origin.</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param tree Default `"rounded"`. Crown type. Full list of options:</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"columnar"`</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal1"`</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal2"`</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"oval"`</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"palm"`</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"rounded"`</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading1"`</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading2"`</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"vase"`</pre></td></tr>
+<tr class="never"><td class="num">18</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"weeping"`</pre></td></tr>
+<tr class="never"><td class="num">19</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param resolution Default `"medium"`. Level of detail of the tree mesh. All options:</pre></td></tr>
+<tr class="never"><td class="num">20</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"low"`</pre></td></tr>
+<tr class="never"><td class="num">21</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"medium"`</pre></td></tr>
+<tr class="never"><td class="num">22</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"high`</pre></td></tr>
+<tr class="never"><td class="num">23</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param offset_origin Default `TRUE`. Whether to offset the crown so that the bottom of the</pre></td></tr>
+<tr class="never"><td class="num">24</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree will be exactly at the origin, aligning it with the trunk.</pre></td></tr>
+<tr class="never"><td class="num">25</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@export</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">27</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@return Filename of OBJ file (as `.txt` file)</pre></td></tr>
+<tr class="never"><td class="num">28</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@examples</pre></td></tr>
+<tr class="never"><td class="num">29</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Load an arrow OBJ</pre></td></tr>
+<tr class="never"><td class="num">30</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'get_flat_crown_file(tree = "rounded", resolution = "high")</pre></td></tr>
+<tr class="never"><td class="num">31</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">get_flat_crown_file = function(tree = "rounded",</pre></td></tr>
+<tr class="never"><td class="num">32</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                               resolution = "medium",</pre></td></tr>
+<tr class="never"><td class="num">33</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                               offset_origin = TRUE) {</pre></td></tr>
+<tr class="covered"><td class="num">34</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_types = c("Columnar",</pre></td></tr>
+<tr class="covered"><td class="num">35</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Pyramidal1",</pre></td></tr>
+<tr class="covered"><td class="num">36</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Pyramidal2",</pre></td></tr>
+<tr class="covered"><td class="num">37</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Oval",</pre></td></tr>
+<tr class="covered"><td class="num">38</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Palm",</pre></td></tr>
+<tr class="covered"><td class="num">39</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Rounded",</pre></td></tr>
+<tr class="covered"><td class="num">40</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Spreading1",</pre></td></tr>
+<tr class="covered"><td class="num">41</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Spreading2",</pre></td></tr>
+<tr class="covered"><td class="num">42</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Vase",</pre></td></tr>
+<tr class="covered"><td class="num">43</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                 "Weeping")</pre></td></tr>
+<tr class="covered"><td class="num">44</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_types = tolower(tree_types)</pre></td></tr>
+<tr class="covered"><td class="num">45</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_files =  c("columnar_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">46</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "evergreen_1_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">47</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "evergreen_2_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">48</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "oval_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">49</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "palm_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">50</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "rounded_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">51</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "spreading_1_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">52</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "spreading_2_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">53</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "vase_clean.txt",</pre></td></tr>
+<tr class="covered"><td class="num">54</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                  "weeping_clean.txt" )</pre></td></tr>
+<tr class="covered"><td class="num">55</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  if(offset_origin) {</pre></td></tr>
+<tr class="covered"><td class="num">56</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">    tree_files =  c("columnar_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">57</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "evergreen_1_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">58</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "evergreen_2_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">59</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "oval_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">60</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "palm_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">61</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "rounded_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">62</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "spreading_1_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">63</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "spreading_2_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">64</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "vase_clean_offset.txt",</pre></td></tr>
+<tr class="covered"><td class="num">65</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                    "weeping_clean_offset.txt" )</pre></td></tr>
+<tr class="never"><td class="num">66</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">67</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree = tolower(tree)</pre></td></tr>
+<tr class="covered"><td class="num">68</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  resolution = tolower(resolution)</pre></td></tr>
+<tr class="covered"><td class="num">69</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  stopifnot(resolution %in% c("low","medium","high"))</pre></td></tr>
+<tr class="covered"><td class="num">70</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  resolution_dir = paste0(resolution, "res")</pre></td></tr>
+<tr class="never"><td class="num">71</td><td class="coverage"></td><td class="covr-source"><pre class="language-r"></pre></td></tr>
+<tr class="covered"><td class="num">72</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  stopifnot(length(tree) == 1)</pre></td></tr>
+<tr class="covered"><td class="num">73</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  if(!tree %in% tree_types) {</pre></td></tr>
+<tr class="missed"><td class="num">74</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">    stop("`tree` must be one of the following: c(",</pre></td></tr>
+<tr class="missed"><td class="num">75</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">         paste0(tree_types,collapse = ", "),</pre></td></tr>
+<tr class="never"><td class="num">76</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">         ")")</pre></td></tr>
+<tr class="never"><td class="num">77</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="covered"><td class="num">78</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_file = tree_files[which(tree == tree_types)]</pre></td></tr>
+<tr class="covered"><td class="num">79</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">  system.file("extdata",resolution_dir,tree_file, package="tree3d", mustWork =TRUE)</pre></td></tr>
+<tr class="never"><td class="num">80</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/generate_tree_color.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@title Get the default color for a tree</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param crown_type Crown type. Full list of options:</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"columnar"`</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal1"`</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal2"`</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"oval"`</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"palm"`</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"rounded"`</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading1"`</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading2"`</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"vase"`</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"weeping"`</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@keywords internal</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@return Hex color</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">get_default_tree_color = function(crown_type) {</pre></td></tr>
+<tr class="covered"><td class="num">18</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_color_data = data.frame(</pre></td></tr>
+<tr class="covered"><td class="num">19</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    tree_type = tolower(c("Columnar",</pre></td></tr>
+<tr class="covered"><td class="num">20</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Pyramidal1",</pre></td></tr>
+<tr class="covered"><td class="num">21</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Pyramidal2",</pre></td></tr>
+<tr class="covered"><td class="num">22</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Oval",</pre></td></tr>
+<tr class="covered"><td class="num">23</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Palm",</pre></td></tr>
+<tr class="covered"><td class="num">24</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Rounded",</pre></td></tr>
+<tr class="covered"><td class="num">25</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Spreading1",</pre></td></tr>
+<tr class="covered"><td class="num">26</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Spreading2",</pre></td></tr>
+<tr class="covered"><td class="num">27</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Vase",</pre></td></tr>
+<tr class="covered"><td class="num">28</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                  "Weeping")),</pre></td></tr>
+<tr class="covered"><td class="num">29</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    trunk_color =  "#8C6F5B",</pre></td></tr>
+<tr class="covered"><td class="num">30</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    tree_color = c("#A2C683",</pre></td></tr>
+<tr class="covered"><td class="num">31</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#066038",</pre></td></tr>
+<tr class="covered"><td class="num">32</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#447765",</pre></td></tr>
+<tr class="covered"><td class="num">33</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#CBD362",</pre></td></tr>
+<tr class="covered"><td class="num">34</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#CCB471",</pre></td></tr>
+<tr class="covered"><td class="num">35</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#7CB262",</pre></td></tr>
+<tr class="covered"><td class="num">36</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#DB8952",</pre></td></tr>
+<tr class="covered"><td class="num">37</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#E0A854",</pre></td></tr>
+<tr class="covered"><td class="num">38</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#75C165",</pre></td></tr>
+<tr class="covered"><td class="num">39</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#AECCB1")</pre></td></tr>
+<tr class="never"><td class="num">40</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  )</pre></td></tr>
+<tr class="covered"><td class="num">41</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  stopifnot(crown_type %in% tree_color_data$tree_type)</pre></td></tr>
+<tr class="covered"><td class="num">42</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">  return(tree_color_data$tree_color[which(tree_color_data$tree_type == crown_type)])</pre></td></tr>
+<tr class="never"><td class="num">43</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/write_tree_to_obj.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@title Write Tree to OBJ</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@description Export the tree mesh to an OBJ file for use in other 3D programs</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param tree_mesh Tree mesh.</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param filename Filename for the OBJ file. If the file extension is not included, it</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'will automatically be added.</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param materials Default `TRUE`. Whether to also write the material (MTL) file.</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param fileext Default `".obj"`. File extension to be added if not present.</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@export</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@return None</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@examples</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Save tree mesh to file</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tempfileloc = tempfile()</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'write_tree_to_obj(tree_mesh(), filename = tempfileloc)</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">write_tree_to_obj = function(tree_mesh,</pre></td></tr>
+<tr class="never"><td class="num">18</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                             filename,</pre></td></tr>
+<tr class="never"><td class="num">19</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                             materials = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">20</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                             fileext = ".obj") {</pre></td></tr>
+<tr class="missed"><td class="num">21</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  stopifnot(!missing(filename))</pre></td></tr>
+<tr class="missed"><td class="num">22</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  rayvertex::write_scene_to_obj(tree_mesh,</pre></td></tr>
+<tr class="missed"><td class="num">23</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                                filename = filename,</pre></td></tr>
+<tr class="missed"><td class="num">24</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                                materials = materials,</pre></td></tr>
+<tr class="missed"><td class="num">25</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">                                fileext = fileext)</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/get_tree_data.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @title Get Tree Data</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @description This function retrieves a data frame of tree default data.</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param tree_name Default `NULL`. The tree name, if only a single tree's info is needed. Otherwise,</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' all trees are returned.</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @export</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @return Returns a data frame.</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @examples</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' # Fetch the tree data frame.</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' get_tree_data()</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' # Get single tree</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' get_tree_data("palm")</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">get_tree_data = function(tree_name = NULL) {</pre></td></tr>
+<tr class="covered"><td class="num">18</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">  tree_color_data = data.frame(</pre></td></tr>
+<tr class="covered"><td class="num">19</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">    name = tolower(c("Columnar",</pre></td></tr>
+<tr class="covered"><td class="num">20</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Pyramidal1",</pre></td></tr>
+<tr class="covered"><td class="num">21</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Pyramidal2",</pre></td></tr>
+<tr class="covered"><td class="num">22</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Oval",</pre></td></tr>
+<tr class="covered"><td class="num">23</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Palm",</pre></td></tr>
+<tr class="covered"><td class="num">24</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Rounded",</pre></td></tr>
+<tr class="covered"><td class="num">25</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Spreading1",</pre></td></tr>
+<tr class="covered"><td class="num">26</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Spreading2",</pre></td></tr>
+<tr class="covered"><td class="num">27</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Vase",</pre></td></tr>
+<tr class="covered"><td class="num">28</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                     "Weeping")),</pre></td></tr>
+<tr class="covered"><td class="num">29</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">    solid_available = c(TRUE, TRUE, TRUE, TRUE,</pre></td></tr>
+<tr class="covered"><td class="num">30</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                        FALSE, FALSE, TRUE, FALSE,</pre></td></tr>
+<tr class="covered"><td class="num">31</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                        FALSE, TRUE),</pre></td></tr>
+<tr class="covered"><td class="num">32</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">    trunk_color =  "#8C6F5B",</pre></td></tr>
+<tr class="covered"><td class="num">33</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">    tree_color = c("#A2C683",</pre></td></tr>
+<tr class="covered"><td class="num">34</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#066038",</pre></td></tr>
+<tr class="covered"><td class="num">35</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#447765",</pre></td></tr>
+<tr class="covered"><td class="num">36</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#CBD362",</pre></td></tr>
+<tr class="covered"><td class="num">37</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#CCB471",</pre></td></tr>
+<tr class="covered"><td class="num">38</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#7CB262",</pre></td></tr>
+<tr class="covered"><td class="num">39</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#DB8952",</pre></td></tr>
+<tr class="covered"><td class="num">40</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#E0A854",</pre></td></tr>
+<tr class="covered"><td class="num">41</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#75C165",</pre></td></tr>
+<tr class="covered"><td class="num">42</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                   "#AECCB1"),</pre></td></tr>
+<tr class="covered"><td class="num">43</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">    trunk_crown_ratio = c(1/3,</pre></td></tr>
+<tr class="covered"><td class="num">44</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/6,</pre></td></tr>
+<tr class="covered"><td class="num">45</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/6,</pre></td></tr>
+<tr class="covered"><td class="num">46</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/3,</pre></td></tr>
+<tr class="covered"><td class="num">47</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/2,</pre></td></tr>
+<tr class="covered"><td class="num">48</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/3,</pre></td></tr>
+<tr class="covered"><td class="num">49</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/3,</pre></td></tr>
+<tr class="covered"><td class="num">50</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/3,</pre></td></tr>
+<tr class="covered"><td class="num">51</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/3,</pre></td></tr>
+<tr class="covered"><td class="num">52</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">                          1/3)</pre></td></tr>
+<tr class="never"><td class="num">53</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  )</pre></td></tr>
+<tr class="covered"><td class="num">54</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">  if(!is.null(tree_name)) {</pre></td></tr>
+<tr class="covered"><td class="num">55</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    stopifnot(tree_name %in% tree_color_data$name)</pre></td></tr>
+<tr class="covered"><td class="num">56</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    return(tree_color_data[tree_color_data$name == tree_name, ])</pre></td></tr>
+<tr class="never"><td class="num">57</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  } else {</pre></td></tr>
+<tr class="covered"><td class="num">58</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">    return(tree_color_data)</pre></td></tr>
+<tr class="never"><td class="num">59</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">60</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/get_crown_file.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@title Get a 3D Crown File</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@description Generate a specific 3D representation of a tree crown,</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'given the parameters for the type of tree crown, the desired level of detail</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'or resolution, and whether or not to offset the crown to align it with the</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'trunk at the origin.</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param tree Default `"rounded"`. Crown type. Full list of options:</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"columnar"`</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal1"`</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"pyramidal2"`</pre></td></tr>
+<tr class="never"><td class="num">12</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"oval"`</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"palm"`</pre></td></tr>
+<tr class="never"><td class="num">14</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"rounded"`</pre></td></tr>
+<tr class="never"><td class="num">15</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading1"`</pre></td></tr>
+<tr class="never"><td class="num">16</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"spreading2"`</pre></td></tr>
+<tr class="never"><td class="num">17</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"vase"`</pre></td></tr>
+<tr class="never"><td class="num">18</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"weeping"`</pre></td></tr>
+<tr class="never"><td class="num">19</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param resolution Default `"medium"`. Level of detail of the tree mesh. All options:</pre></td></tr>
+<tr class="never"><td class="num">20</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"low"`</pre></td></tr>
+<tr class="never"><td class="num">21</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"medium"`</pre></td></tr>
+<tr class="never"><td class="num">22</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'`"high`</pre></td></tr>
+<tr class="never"><td class="num">23</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@param offset_origin Default `TRUE`. Whether to offset the crown so that the bottom of the</pre></td></tr>
+<tr class="never"><td class="num">24</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'tree will be exactly at the origin, aligning it with the trunk.</pre></td></tr>
+<tr class="never"><td class="num">25</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @param solid Default `FALSE`. Whether the crown should be a solid mesh (`TRUE`), or a collection of flat</pre></td></tr>
+<tr class="never"><td class="num">26</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' 2D planes (`FALSE`).</pre></td></tr>
+<tr class="never"><td class="num">27</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@export</pre></td></tr>
+<tr class="never"><td class="num">28</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">29</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@return Filename of OBJ file (as `.txt` file)</pre></td></tr>
+<tr class="never"><td class="num">30</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'@examples</pre></td></tr>
+<tr class="never"><td class="num">31</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'#Get a crown OBJ</pre></td></tr>
+<tr class="never"><td class="num">32</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'get_crown_file(tree = "rounded", resolution = "high")</pre></td></tr>
+<tr class="never"><td class="num">33</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">get_crown_file = function(tree = "oval",</pre></td></tr>
+<tr class="never"><td class="num">34</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                          resolution = "medium",</pre></td></tr>
+<tr class="never"><td class="num">35</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                          offset_origin = TRUE,</pre></td></tr>
+<tr class="never"><td class="num">36</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">                          solid = FALSE) {</pre></td></tr>
+<tr class="covered"><td class="num">37</td><td class="coverage">3<em>x</em></td><td class="covr-source"><pre class="language-r">  if(solid) {</pre></td></tr>
+<tr class="covered"><td class="num">38</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">    get_solid_crown_file(tree = tree,</pre></td></tr>
+<tr class="covered"><td class="num">39</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                         resolution = resolution,</pre></td></tr>
+<tr class="covered"><td class="num">40</td><td class="coverage">2<em>x</em></td><td class="covr-source"><pre class="language-r">                         offset_origin = offset_origin)</pre></td></tr>
+<tr class="never"><td class="num">41</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  } else {</pre></td></tr>
+<tr class="covered"><td class="num">42</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">    get_flat_crown_file(tree = tree,</pre></td></tr>
+<tr class="covered"><td class="num">43</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                        resolution = resolution,</pre></td></tr>
+<tr class="covered"><td class="num">44</td><td class="coverage">1<em>x</em></td><td class="covr-source"><pre class="language-r">                        offset_origin = offset_origin)</pre></td></tr>
+<tr class="never"><td class="num">45</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">  }</pre></td></tr>
+<tr class="never"><td class="num">46</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<div data-file="R/util-pkgdown.R" class="covr-hidden"><table class="table-condensed"><tbody>
+<tr class="never"><td class="num">1</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @title Run Documentation</pre></td></tr>
+<tr class="never"><td class="num">2</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">3</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @description This function determines if the examples are being run in pkgdown. It is not meant to be called by the user.</pre></td></tr>
+<tr class="never"><td class="num">4</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">5</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @export</pre></td></tr>
+<tr class="never"><td class="num">6</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#'</pre></td></tr>
+<tr class="never"><td class="num">7</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @return Boolean value.</pre></td></tr>
+<tr class="never"><td class="num">8</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' @examples</pre></td></tr>
+<tr class="never"><td class="num">9</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' # See if the documentation should be run.</pre></td></tr>
+<tr class="never"><td class="num">10</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">#' run_documentation()</pre></td></tr>
+<tr class="never"><td class="num">11</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">run_documentation = function() {</pre></td></tr>
+<tr class="missed"><td class="num">12</td><td class="coverage">!</td><td class="covr-source"><pre class="language-r">  return(identical(Sys.getenv("IN_PKGDOWN"), "true"))</pre></td></tr>
+<tr class="never"><td class="num">13</td><td class="coverage"></td><td class="covr-source"><pre class="language-r">}</pre></td></tr>
+</tbody></table></div>
+<script>(function(script) {
+  var files = script ? script.parentNode : document;
+  files.querySelectorAll('div.covr-files pre').forEach(function(block) {
+    covrHljs.highlightElement(block);
+  });
+})(document.currentScript);</script></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
